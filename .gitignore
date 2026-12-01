@@ -1,0 +1,9 @@
+node_modules
+.env
+log.txt
+google-key.json
+latency.jsonl
+latency-baseline.jsonl
+latency-*.jsonl
+messages.jsonl
+employees-cache.json

@@ -1,0 +1,26 @@
+{
+  "name": "voice-receptionist",
+  "version": "1.0.0",
+  "description": "Voice AI receptionist: LiveKit + Deepgram + Gemini, Google Calendar booking, Supabase directory, hard safety gates",
+  "main": "agent.mjs",
+  "scripts": {
+    "test": "node gate-test.mjs",
+    "start": "node agent.mjs dev",
+    "test:conversation": "node conversation-test.mjs",
+    "test:message": "node conversation-test.mjs message",
+    "latency": "node latency-report.mjs",
+    "messages": "node messages.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@livekit/agents": "1.11.0",
+    "@livekit/agents-plugin-deepgram": "1.11.0",
+    "@livekit/agents-plugin-silero": "1.11.0",
+    "@supabase/supabase-js": "2.119.2",
+    "google-auth-library": "11.3.4",
+    "zod": "4.6.7"
+  }
+}
